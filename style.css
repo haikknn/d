@@ -1,0 +1,1 @@
+interface StartScreenProps{onStart:(preset: WorldPreset) =>void;}
